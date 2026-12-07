@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Six Months of Us</title>
+  <meta name="description" content="A 6-month anniversary gift made with love.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Scroll progress indicator -->
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Ambient floating petals layer (decorative, pausable) -->
+  <div id="ambient-petals" class="ambient-petals" aria-hidden="true"></div>
+
+  <!-- Minimal floating header -->
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Page sections">
+      <a href="#letter" class="nav-brand" id="nav-brand">6 Months</a>
+      <ul class="nav-links">
+        <li><a href="#letter">Letter</a></li>
+        <li><a href="#counter">Our Time</a></li>
+        <li><a href="#timeline">Timeline</a></li>
+        <li><a href="#gallery">Memories</a></li>
+        <li><a href="#reasons">Reasons</a></li>
+      </ul>
+      <button type="button" id="motion-toggle" class="motion-toggle">
+        <span class="motion-toggle-dot" aria-hidden="true"></span>
+        <span id="motion-toggle-label">Pause petals</span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. Hero Section -->
+    <section class="hero" id="top">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="eyebrow" id="hero-eyebrow">Six Months Together</p>
+        <h1 class="hero-title">
+          Happy 6 Months,<br>
+          <span class="hero-name" id="hero-partner-name">My Love</span>
+        </h1>
+        <p class="hero-subtitle" id="hero-subtitle">
+          Half a year of quiet mornings, inside jokes, and my favorite moments—all because of you.
+        </p>
+        <div class="hero-actions">
+          <a href="#letter" class="btn btn-primary">Open Your Letter</a>
+          <a href="#counter" class="btn btn-ghost">See Our Time</a>
+        </div>
+      </div>
+      <a href="#letter" class="scroll-cue" aria-label="Scroll to love letter">
+        <span>Scroll gently</span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <path d="M12 5v14M5 12l7 7 7-7" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </section>
+
+    <!-- 2. Interactive Love Letter / Envelope Reveal -->
+    <section class="section section-letter" id="letter">
+      <div class="container">
+        <div class="section-heading reveal-on-scroll">
+          <p class="eyebrow">For Your Eyes Only</p>
+          <h2>A Little Note for You</h2>
+        </div>
+
+        <div class="envelope-stage">
+          <div class="envelope-wrapper" id="envelope-wrapper" data-open="false">
+            <div class="envelope-back" aria-hidden="true"></div>
+
+            <article class="letter-paper" id="letter-paper" aria-hidden="true">
+              <div class="letter-inner">
+                <p class="letter-date" id="letter-date">December 7, 2026</p>
+                <p class="letter-salutation" id="letter-salutation">Dearest My Love,</p>
+                <div class="letter-body" id="letter-body"></div>
+                <p class="letter-signoff">
+                  <span id="letter-closing">Forever yours,</span><br>
+                  <span class="letter-signature" id="letter-signature">Yours Always</span>
+                </p>
+              </div>
+            </article>
+
+            <div class="envelope-front" aria-hidden="true"></div>
+            <div class="envelope-flap" aria-hidden="true"></div>
+
+            <button
+              type="button"
+              class="wax-seal-btn"
+              id="wax-seal-btn"
+              aria-expanded="false"
+              aria-controls="letter-paper"
+            >
+              <span class="wax-seal-crest" aria-hidden="true">♥</span>
+              <span class="wax-seal-hint">Tap to break the seal</span>
+            </button>
+          </div>
+
+          <div class="envelope-controls">
+            <button type="button" class="btn btn-ghost btn-sm" id="toggle-envelope-btn">
+              Open Envelope
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Live "6 Months Together" Counter & Stats -->
+    <section class="section section-counter" id="counter">
+      <div class="container">
+        <div class="section-heading reveal-on-scroll">
+          <p class="eyebrow">Every Second Counts</p>
+          <h2>Time Since We Began</h2>
+          <p class="section-lead" id="counter-since-label">Counting every moment since June 7, 2026</p>
+        </div>
+
+        <div class="counter-grid reveal-on-scroll" aria-live="off">
+          <div class="counter-card">
+            <span class="counter-value" id="count-months">6</span>
+            <span class="counter-label">Months</span>
+          </div>
+          <div class="counter-card">
+            <span class="counter-value" id="count-days">0</span>
+            <span class="counter-label">Total Days</span>
+          </div>
+          <div class="counter-card">
+            <span class="counter-value" id="count-hours">0</span>
+            <span class="counter-label">Hours</span>
+          </div>
+          <div class="counter-card">
+            <span class="counter-value" id="count-minutes">0</span>
+            <span class="counter-label">Minutes</span>
+          </div>
+          <div class="counter-card counter-card-accent">
+            <span class="counter-value" id="count-seconds">0</span>
+            <span class="counter-label">Seconds</span>
+          </div>
+        </div>
+
+        <div class="stats-ribbon reveal-on-scroll" id="stats-ribbon"></div>
+      </div>
+    </section>
+
+    <!-- 4. Memory Timeline / Milestone Cards -->
+    <section class="section section-timeline" id="timeline">
+      <div class="container">
+        <div class="section-heading reveal-on-scroll">
+          <p class="eyebrow">Chapter by Chapter</p>
+          <h2>Our Story So Far</h2>
+          <p class="section-lead">Little milestones that turned into my favorite memories.</p>
+        </div>
+
+        <ol class="timeline-list" id="timeline-list"></ol>
+      </div>
+    </section>
+
+    <!-- 5. Photo Gallery / Polaroid Wall -->
+    <section class="section section-gallery" id="gallery">
+      <div class="container">
+        <div class="section-heading reveal-on-scroll">
+          <p class="eyebrow">Snapshots &amp; Keepsakes</p>
+          <h2>Our Polaroid Wall</h2>
+          <p class="section-lead">Click any Polaroid to take a closer look.</p>
+        </div>
+
+        <div class="polaroid-grid" id="polaroid-grid"></div>
+      </div>
+    </section>
+
+    <!-- 6. "Reasons I Love You" Interactive Card Deck -->
+    <section class="section section-reasons" id="reasons">
+      <div class="container">
+        <div class="section-heading reveal-on-scroll">
+          <p class="eyebrow">Just a Few of Many</p>
+          <h2>Reasons I Adore You</h2>
+          <p class="section-lead">Draw a card whenever you want a reminder.</p>
+        </div>
+
+        <div class="deck-area reveal-on-scroll">
+          <div class="card-stack" id="card-stack">
+            <div class="deck-shadow deck-shadow-2" aria-hidden="true"></div>
+            <div class="deck-shadow deck-shadow-1" aria-hidden="true"></div>
+            <article class="reason-card" id="reason-card" tabindex="0" aria-live="polite">
+              <div class="reason-card-top">
+                <span class="reason-number" id="reason-number">01 / 08</span>
+                <span class="reason-tag" id="reason-tag">Little Things</span>
+              </div>
+              <blockquote class="reason-quote" id="reason-quote"></blockquote>
+              <p class="reason-subtext" id="reason-subtext"></p>
+            </article>
+          </div>
+
+          <div class="deck-controls">
+            <button type="button" class="btn btn-ghost" id="prev-reason-btn" aria-label="Previous reason">
+              &larr; Previous
+            </button>
+            <button type="button" class="btn btn-primary" id="next-reason-btn">
+              Next Reason &rarr;
+            </button>
+            <button type="button" class="btn btn-ghost" id="shuffle-reason-btn">
+              Shuffle
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-heart" aria-hidden="true">♥</p>
+      <p class="footer-message" id="footer-message">
+        Made with all my heart for our 6-month anniversary. Here’s to every month ahead.
+      </p>
+      <a href="#top" class="footer-top-link">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Accessible Native Lightbox Dialog for Polaroids -->
+  <dialog id="photo-lightbox" class="photo-lightbox" closedby="any" aria-labelledby="lightbox-caption">
+    <form method="dialog" class="lightbox-header">
+      <button type="submit" class="lightbox-close" aria-label="Close photo preview">&times;</button>
+    </form>
+    <figure class="lightbox-figure">
+      <div class="lightbox-media" id="lightbox-media"></div>
+      <figcaption class="lightbox-caption" id="lightbox-caption"></figcaption>
+      <p class="lightbox-date" id="lightbox-date"></p>
+    </figure>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
