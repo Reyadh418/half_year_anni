@@ -64,25 +64,25 @@ const GIFT_CONFIG = {
   ],
   photos: [
     {
-      image: "images/WhatsApp Image 2026-12-08 at 01.32.57.jpeg",
+      image: "./Images/fuchka-date.jpeg",
       caption: "Fuchka, lassi & your shy hands",
       date: "Street-side evening",
       tilt: "-2.5deg"
     },
     {
-      image: "images/WhatsApp Image 2026-12-08 at 01.33.31.jpeg",
+      image: "./Images/pasta-date.jpeg",
       caption: "Us, pasta & my favorite smile",
       date: "Date night together",
       tilt: "2deg"
     },
     {
-      image: "images/WhatsApp Image 2026-12-08 at 01.35.17.jpeg",
+      image: "./Images/jhumka-smile.jpeg",
       caption: "Those jhumkas & that look, Riya",
       date: "My jaan",
       tilt: "-1.5deg"
     },
     {
-      image: "images/WhatsApp Image 2026-12-08 at 01.36.13.jpeg",
+      image: "./Images/bunny-phone.jpeg",
       caption: "Peeking behind the bunny phone",
       date: "Caught being adorable",
       tilt: "2.6deg"
@@ -357,9 +357,9 @@ function initPolaroidGallery() {
 
     if (photo.image) {
       const img = document.createElement("img");
-      img.src = photo.image;
+      img.src = encodeURI(photo.image);
       img.alt = photo.caption;
-      img.loading = "lazy";
+      img.decoding = "async";
       frame.appendChild(img);
     } else {
       frame.appendChild(createPlaceholderVisual(photo.caption));
@@ -378,7 +378,7 @@ function initPolaroidGallery() {
       lightboxMedia.innerHTML = "";
       if (photo.image) {
         const img = document.createElement("img");
-        img.src = photo.image;
+        img.src = encodeURI(photo.image);
         img.alt = photo.caption;
         lightboxMedia.appendChild(img);
       } else {
@@ -459,6 +459,24 @@ function initReasonsDeck() {
   card.addEventListener("keydown", (e) => {
     if (e.key === "ArrowRight") go(1);
     if (e.key === "ArrowLeft") go(-1);
+  });
+
+  // Touch / pointer swipe support for mobile & iPad
+  let startX = null;
+  let startY = null;
+  card.addEventListener("pointerdown", (e) => {
+    startX = e.clientX;
+    startY = e.clientY;
+  });
+  card.addEventListener("pointerup", (e) => {
+    if (startX === null || startY === null) return;
+    const dx = e.clientX - startX;
+    const dy = e.clientY - startY;
+    startX = null;
+    startY = null;
+    if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) {
+      go(dx < 0 ? 1 : -1);
+    }
   });
 
   renderCard(false);
