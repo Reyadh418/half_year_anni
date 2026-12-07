@@ -6,123 +6,128 @@
  * ============================================================
  */
 const GIFT_CONFIG = {
-  partnerName: "My Love",
-  yourName: "Yours Always",
+  partnerName: "Isha ji",
+  yourName: "Your Lucha",
   // Format: YYYY-MM-DDTHH:mm:ss (local time)
   startDate: "2026-06-08T00:00:00",
   letterDate: "December 8, 2026",
   heroSubtitle:
-    "Half a year of quiet mornings, inside jokes, and my favorite moments—all because of you.",
+    "From nervous beginnings on June 8 to becoming your “lucha”—half a year with you, my Riya, my babe, my jaan.",
   letterParagraphs: [
-    "Six months ago, my favorite chapter quietly began. What I love most isn’t just the big milestones—it’s how effortless everything feels when you’re around.",
-    "Thank you for every laugh we’ve shared, every late-night conversation, and every little moment where you made an ordinary day feel unforgettable.",
-    "This page is just a small keepsake to remind you how deeply appreciated, admired, and loved you are—today and in every month waiting for us."
+    "My dearest Isha ji—my Riya, my baby, my jaan—six months ago today I was all nerves. Somewhere along the way, those nerves turned into late-night talks, our first meet, our first real date, and you calling me “lucha” like it was the most natural thing in the world.",
+    "We haven’t had a fairytale without bumps. We’ve had small conflicts in August, big fights in November, SAT pressure, and an October where I was buried in work and sickness—yet through all of it, you stayed right beside me and proved that nothing is ever bigger than “us.”",
+    "From dreaming about USA undergrad together to hiding your face over fuchka and lassi, every piece of these six months feels like a lifetime I never want to trade. Happy 6-month anniversary, jaan—here’s to us growing even stronger."
   ],
   timeline: [
     {
-      date: "Month 1 • June",
-      title: "Where It All Started",
+      date: "June 8, 2026",
+      title: "From Nervousness to “Lucha”",
       description:
-        "The day we decided to take a chance on us—and I still remember how nervous and happy I felt."
+        "The day we started. All the early nervousness slowly melted into comfort, teasing, and you giving me my favorite nickname."
     },
     {
-      date: "Month 2 • July",
-      title: "Our First Late-Night Talks",
+      date: "July 2026",
+      title: "Late-Night Talks & Our First Real Date",
       description:
-        "Hours felt like minutes. Somewhere between the jokes and quiet pauses, you became my favorite person to talk to."
+        "Hours disappearing on late-night calls, getting closer, finally meeting, and having our first real date together."
     },
     {
-      date: "Month 3 • August",
-      title: "Learning Your Little Habits",
+      date: "August 2026",
+      title: "Nothing Is Bigger Than “Us”",
       description:
-        "Your favorite coffee order, the way your eyes light up when you’re excited, and all the tiny details I adore."
+        "A few small conflicts came our way, and we learned early on that choosing each other matters more than winning an argument."
     },
     {
-      date: "Month 4 • September",
-      title: "Our Favorite Adventure",
+      date: "September 2026",
+      title: "Dreaming of USA Undergrad Together",
       description:
-        "Getting a little lost, laughing through it anyway, and realizing anywhere feels right as long as we’re together."
+        "Planning our future out loud—dreaming about undergrad in the USA and imagining all the miles we’d cross side by side."
     },
     {
-      date: "Month 5 • October",
-      title: "Cozy Evenings & Comfort",
+      date: "October 2026",
+      title: "You Stayed Beside Me",
       description:
-        "By month five, being with you felt like home—warm, calm, and endlessly reassuring."
+        "A month of almost total busyness and sickness for me—and even when I had little to give, you never left my side."
     },
     {
-      date: "Month 6 • December",
-      title: "Half a Year of Us",
+      date: "November 2026",
+      title: "My SAT, Big Fights & Growing Stronger",
       description:
-        "183+ days later, I’m even more grateful for you than on day one. Happy 6 months, my love."
+        "Heavy SAT prep and some of our biggest fights yet—but instead of breaking us, it only made us hold on tighter."
+    },
+    {
+      date: "December 8, 2026",
+      title: "Happy Six Months (Feels Like Six Years)",
+      description:
+        "Half a year of loving you, Riya. Thank you for being my peace, my chaos, and my favorite person."
     }
   ],
   photos: [
     {
-      // Replace `image: ""` with a path like "assets/photo1.jpg"
-      image: "",
-      caption: "Day one & butterflies",
-      date: "June 2026",
+      image: "images/WhatsApp Image 2026-12-08 at 01.32.57.jpeg",
+      caption: "Fuchka, lassi & your shy hands",
+      date: "Street-side evening",
       tilt: "-2.5deg"
     },
     {
-      image: "",
-      caption: "My favorite smile",
-      date: "July 2026",
+      image: "images/WhatsApp Image 2026-12-08 at 01.33.31.jpeg",
+      caption: "Us, pasta & my favorite smile",
+      date: "Date night together",
       tilt: "2deg"
     },
     {
-      image: "",
-      caption: "Golden hour together",
-      date: "September 2026",
+      image: "images/WhatsApp Image 2026-12-08 at 01.35.17.jpeg",
+      caption: "Those jhumkas & that look, Riya",
+      date: "My jaan",
       tilt: "-1.5deg"
     },
     {
-      image: "",
-      caption: "Six months & counting",
-      date: "December 2026",
+      image: "images/WhatsApp Image 2026-12-08 at 01.36.13.jpeg",
+      caption: "Peeking behind the bunny phone",
+      date: "Caught being adorable",
       tilt: "2.6deg"
     }
   ],
   reasons: [
     {
-      tag: "Your Laugh",
-      quote: "The way your laugh can turn my worst day around in half a second.",
-      subtext: "Honestly, it’s my favorite sound in the world."
+      tag: "Your Nickname for Me",
+      quote: "How “lucha” sounds like the sweetest word in the world when it comes from you.",
+      subtext: "Only you get to call me that, babe."
     },
     {
-      tag: "Kindness",
-      quote: "How gently and thoughtfully you care for the people around you.",
-      subtext: "You make everyone feel seen."
+      tag: "October",
+      quote: "The way you stayed right beside me when I was sick, exhausted, and buried in work.",
+      subtext: "I’ll never forget how cared for you made me feel."
     },
     {
-      tag: "Comfort",
-      quote: "How quiet moments with you never feel empty—they feel peaceful.",
-      subtext: "Just sitting next to you is enough."
+      tag: "Shy Moments",
+      quote: "Hiding your face behind your hands over fuchka—or peeking behind your bunny phone.",
+      subtext: "You’re effortlessly cute without even trying."
     },
     {
-      tag: "Inside Jokes",
-      quote: "Our ridiculous inside jokes that nobody else would ever understand.",
-      subtext: "And how we still laugh at them every time."
+      tag: "Our Resilience",
+      quote: "Even after August’s small bumps and November’s big fights, we always choose “us.”",
+      subtext: "Nothing is bigger than us, jaan."
     },
     {
-      tag: "Your Mind",
-      quote: "Listening to you talk about the things you love and care about.",
-      subtext: "I could listen to you for hours."
+      tag: "Big Dreams",
+      quote: "Dreaming about USA undergrad together and building a future that has both of us in it.",
+      subtext: "Every goal feels better when you’re part of it."
     },
     {
-      tag: "Support",
-      quote: "The way you believe in me, even on days when I’m doubting myself.",
-      subtext: "You make me want to be my best self."
+      tag: "That Smile",
+      quote: "Your warm smile in jhumkas—the one that makes my whole heart go quiet.",
+      subtext: "My favorite view, every single time."
     },
     {
-      tag: "Little Things",
-      quote: "Every good-morning text, warm hug, and small check-in you send.",
-      subtext: "You never let me forget I’m on your mind."
+      tag: "Late Nights",
+      quote: "Our July late-night talks where time stopped making sense and everything felt close.",
+      subtext: "I could stay up talking to you forever."
     },
     {
-      tag: "Our Future",
-      quote: "How excited I am for every month, season, and memory still ahead of us.",
-      subtext: "Six months is just the beginning."
+      tag: "All of You",
+      quote: "Whether I’m calling you Isha ji, Riya, babe, baby, or jaan—you’re home to me.",
+      subtext: "Happy 6 months, my love."
     }
   ]
 };
