@@ -9,8 +9,8 @@ const GIFT_CONFIG = {
   partnerName: "My Love",
   yourName: "Yours Always",
   // Format: YYYY-MM-DDTHH:mm:ss (local time)
-  startDate: "2026-06-07T00:00:00",
-  letterDate: "December 7, 2026",
+  startDate: "2026-06-08T00:00:00",
+  letterDate: "December 8, 2026",
   heroSubtitle:
     "Half a year of quiet mornings, inside jokes, and my favorite moments—all because of you.",
   letterParagraphs: [
